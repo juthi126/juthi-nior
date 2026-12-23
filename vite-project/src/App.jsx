@@ -48,7 +48,7 @@ async function placeOrder() {
           (sum, item) => sum + Number(item.price) * (item.quantity || 1),
           0
         ),
-        items: cart
+        item: cart
       }
     ])
 
@@ -176,7 +176,7 @@ async function getProducts() {
     <div className="cart-panel">
       <h2>THANK YOU!</h2>
       <p>Your order has been placed successfully.</p>
-      <h3>SQUARE FEET</h3>
+      <h3>JUTHÉ NOIR</h3>
 
       <button
         onClick={() => setOrderSuccess(false)}
