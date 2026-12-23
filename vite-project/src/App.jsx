@@ -1,29 +1,29 @@
-import { supabase } from './services/supabase'
 import './App.css'
 import { useEffect, useState } from 'react'
 
 function App() {
-  function updateQuantity(index, change) {
-    function removeFromCart(index) {
-  setCart((prevCart) =>
-    prevCart.filter((item, i) => i !== index)
-  )
-}
-  setCart((prevCart) =>
-    prevCart.map((item, i) =>
-      i === index
-        ? { ...item, quantity: Math.max(1, (item.quantity || 1) + change) }
-        : item
-    )
-  )
-}
-  console.log('Supabase connected:', !!supabase)
   const [products, setProducts] = useState([])
   const [cart, setCart] = useState([])
   const [isCartOpen, setIsCartOpen] = useState(false)
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
   const [orderSuccess, setOrderSuccess] = useState(false)
 
+  function updateQuantity(index, change) {
+    setCart((prevCart) =>
+      prevCart.map((item, i) =>
+        i === index
+          ? { ...item, quantity: Math.max(1, (item.quantity || 1) + change) }
+          : item
+      )
+    )
+  }
+
+  function removeFromCart(index) {
+    setCart((prevCart) =>
+      prevCart.filter((item, i) => i !== index)
+    )
+  }
+ console.log('Supabase connected:', !!supabase)
   function addToCart(product) {
   setCart((prevCart) => {
     const newCart = [...prevCart, product]
