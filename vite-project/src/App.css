@@ -951,3 +951,20 @@ body {
   border: 1px solid #D6C7AE;
   color: #302A25;
 }
+.site-logo {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .site-logo {
+    height: 42px;
+  }
+}

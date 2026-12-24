@@ -255,7 +255,7 @@ if (window.location.pathname === '/reset-password') {
 
 
 <footer className="footer">
-  <h2>JUTHÉ NOIR</h2>
+  <img src="/logo.png" alt="JUTHÉ NOIR Logo" className="site-logo" />
   <p>Wear Your Space.</p>
 
   <div className="footer-links">
