@@ -90,7 +90,7 @@ if (window.location.pathname === '/reset-password') {
   return (
     <>
       <nav className="navbar">
-  <h2>JUTHÉ NOIR</h2>
+  <img src="/logo.png" alt="JUTHÉ NOIR Logo" className="site-logo" />
 
   <div className="nav-links">
     <a href="/">Home</a>
