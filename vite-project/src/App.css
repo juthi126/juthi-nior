@@ -968,3 +968,15 @@ body {
     height: 42px;
   }
 }
+.site-logo {
+  height: 75px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .site-logo {
+    height: 58px;
+  }
+}
