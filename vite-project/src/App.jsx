@@ -48,15 +48,15 @@ async function placeOrder() {
           (sum, item) => sum + Number(item.price) * (item.quantity || 1),
           0
         ),
-        item: cart
+        items: cart
       }
     ])
 
   if (error) {
-    console.error(error)
-    alert('Order failed!')
-    return
-  }
+  console.error('ORDER ERROR:', error.message, error.details, error.hint)
+  alert(error.message)
+  return
+}
 
   setOrderSuccess(true)
   setCart([])
