@@ -1,8 +1,12 @@
+import Admin from './Admin.jsx'
+import ResetPassword from './ResetPassword'
 import { supabase } from './services/supabase'
 import './App.css'
 import { useEffect, useState } from 'react'
 
 function App() {
+    
+  
   const [products, setProducts] = useState([])
   const [cart, setCart] = useState([])
   const [isCartOpen, setIsCartOpen] = useState(false)
@@ -76,6 +80,13 @@ async function getProducts() {
   }
 
   setProducts(data)
+}
+if (window.location.pathname === '/admin') {
+  return <Admin />
+}
+
+if (window.location.pathname === '/reset-password') {
+  return <ResetPassword />
 }
   return (
     <>

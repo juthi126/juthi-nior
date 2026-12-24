@@ -534,3 +534,56 @@ body {
     padding: 50px 5%;
   }
 }
+.admin-page {
+  min-height: 100vh;
+  padding: 50px 8%;
+  background: #f7f5f0;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.admin-page h1 {
+  letter-spacing: 5px;
+  text-align: center;
+}
+
+.admin-page h2,
+.admin-page > p {
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+.admin-page form {
+  max-width: 400px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-page input {
+  padding: 15px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+.admin-page button {
+  padding: 14px 22px;
+  border: none;
+  background: #252525;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.admin-order {
+  background: white;
+  padding: 25px;
+  margin: 25px 0;
+  border: 1px solid #ddd;
+  overflow-wrap: anywhere;
+}
+
+.admin-order pre {
+  white-space: pre-wrap;
+}
