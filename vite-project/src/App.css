@@ -980,3 +980,14 @@ body {
     height: 58px;
   }
 }
+.navbar .site-logo {
+  height: 90px !important;
+  width: auto !important;
+  max-height: none !important;
+}
+
+@media (max-width: 768px) {
+  .navbar .site-logo {
+    height: 70px !important;
+  }
+}
