@@ -991,3 +991,110 @@ body {
     height: 70px !important;
   }
 }
+/* Premium Fashion Design */
+
+.announcement-bar {
+  background: #b69a69;
+  color: #171512;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.announcement-bar span {
+  margin-left: 20px;
+}
+
+.navbar {
+  min-height: 90px;
+  padding: 10px 5%;
+  background: #111;
+}
+
+.site-logo {
+  height: 75px;
+  width: auto;
+}
+
+.nav-links a {
+  text-decoration: none;
+  transition: color .3s;
+}
+
+.nav-links a:hover {
+  color: #b69a69;
+}
+
+.category-section {
+  padding: 70px 6%;
+  background: #f5f0e7;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.category-card {
+  min-height: 180px;
+  background: #211e1a;
+  color: #f5f0e7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: .3s;
+}
+
+.category-card:hover {
+  background: #632d37;
+  transform: translateY(-5px);
+}
+
+.category-card h3 {
+  letter-spacing: 4px;
+}
+
+.category-card a {
+  color: #b69a69;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.product-card {
+  transition: transform .3s, box-shadow .3s;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px #17151220;
+}
+
+.add-cart {
+  transition: .3s;
+}
+
+.add-cart:hover {
+  background: #632d37;
+}
+
+@media (max-width: 768px) {
+  .announcement-bar span {
+    display: none;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    padding: 8px 3%;
+  }
+
+  .site-logo {
+    height: 65px;
+  }
+}

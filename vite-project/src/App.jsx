@@ -89,23 +89,32 @@ if (window.location.pathname === '/reset-password') {
 }
   return (
     <>
-      <nav className="navbar">
-  <img src="/logo.png" alt="JUTHÉ NOIR Logo" className="site-logo" />
-
-  <div className="nav-links">
-    <a href="/">Home</a>
-    <a href="/shop">Shop</a>
-    <a href="/about">About</a>
-    <a href="/contact">Contact</a>
+      <>
+  <div className="announcement-bar">
+    ✨ FREE SHIPPING ON ORDERS OVER ৳2000
+    <span>PREMIUM FASHION. TIMELESS STYLE.</span>
   </div>
 
-  <button
-    className="cart"
-    onClick={() => setIsCartOpen(true)}
-  >
-    Cart ({cart.length})
-  </button>
-</nav>
+  <nav className="navbar">
+    <a href="/" className="brand-logo">
+      <img src="/logo.png" alt="JUTHÉ NOIR" className="site-logo" />
+    </a>
+
+    <div className="nav-links">
+      <a href="/">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#footer">Contact</a>
+    </div>
+
+    <button
+      className="cart"
+      onClick={() => setIsCartOpen(true)}
+    >
+      BAG ({cart.length})
+    </button>
+  </nav>
+</>
 {isCartOpen && (
   <div className="cart-overlay">
     <div className="cart-panel">
@@ -198,16 +207,50 @@ if (window.location.pathname === '/reset-password') {
 )}
      
 <section className="hero">
-  <p>THE ART OF ELEGANCE</p>
-  <h1>JUTHÉ<br />NOIR.</h1>
-  <p>TIMELESS FORMAL WEAR. EFFORTLESS LUXURY.</p>
-  <button onClick={() => document.querySelector('.products').scrollIntoView({ behavior: 'smooth' })}>
-    EXPLORE COLLECTION →
-  </button>
-  <span>EST. 2026</span>
-</section>
+  <div className="hero-content">
+    <p className="hero-label">NEW COLLECTION 2026</p>
 
-<section className="products">
+    <h1>JUTHÉ<br />NOIR.</h1>
+
+    <h2>Wear the Elegance.</h2>
+
+    <p className="hero-description">
+      Discover premium fashion crafted for your unique style.
+    </p>
+
+    <button
+      onClick={() =>
+        document.querySelector('.products').scrollIntoView({
+          behavior: 'smooth'
+        })
+      }
+    >
+      SHOP NOW →
+    </button>
+  </div>
+
+  <div className="hero-features">
+    <p>◇ Premium Quality</p>
+    <p>✧ Elegant Fashion</p>
+    <p>♧ Timeless Style</p>
+  </div>
+</section>
+<section className="category-section" id="categories">
+  <div className="section-heading">
+    <p>EXPLORE OUR COLLECTION</p>
+    <h2>SHOP BY CATEGORY</h2>
+  </div>
+
+  <div className="category-grid">
+    {['MEN', 'WOMEN', 'HOODIES', 'T-SHIRTS', 'SHIRTS', 'PANTS'].map((category) => (
+      <div className="category-card" key={category}>
+        <h3>{category}</h3>
+        <a href="#products">SHOP NOW →</a>
+      </div>
+    ))}
+  </div>
+</section>
+<section className="products" id="products">
   <div className="section-heading">
     <p>CURATED WITH ELEGANCE</p>
     <h2>THE FORMAL EDIT.</h2>
