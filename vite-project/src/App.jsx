@@ -250,6 +250,21 @@ if (window.location.pathname === '/reset-password') {
     ))}
   </div>
 </section>
+<section className="category-section" id="categories">
+  <div className="section-heading">
+    <p>EXPLORE OUR COLLECTION</p>
+    <h2>SHOP BY CATEGORY</h2>
+  </div>
+
+  <div className="category-grid">
+    {['MEN', 'WOMEN', 'HOODIES', 'T-SHIRTS', 'SHIRTS', 'PANTS'].map((category) => (
+      <div className="category-card" key={category}>
+        <h3>{category}</h3>
+        <a href="#products">SHOP NOW →</a>
+      </div>
+    ))}
+  </div>
+</section>
 <section className="products" id="products">
   <div className="section-heading">
     <p>CURATED WITH ELEGANCE</p>
