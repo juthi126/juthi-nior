@@ -309,7 +309,7 @@ if (window.location.pathname === '/reset-password') {
   </div>
 
   <p className="copyright">
-    © 2026 SQUARE FEET. All Rights Reserved.
+    © 2026 JUTHÉ NOIR . All Rights Reserved.
   </p>
 </footer>
 
