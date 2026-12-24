@@ -1098,3 +1098,8 @@ body {
     height: 65px;
   }
 }
+.hero-content h2 {
+  color: #B69A69 !important;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
