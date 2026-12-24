@@ -249,7 +249,7 @@ if (window.location.pathname === '/reset-password') {
       </div>
     ))}
   </div>
-
+</section>
 <section className="products" id="products">
   <div className="section-heading">
     <p>CURATED WITH ELEGANCE</p>
