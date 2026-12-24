@@ -587,3 +587,181 @@ body {
 .admin-order pre {
   white-space: pre-wrap;
 }
+
+/* JUTHE NOIR - PREMIUM FINISH */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #F5F3EB;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 22px 7%;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.navbar h2 {
+  letter-spacing: 5px;
+  font-size: 26px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 40px 20px;
+  background:
+    linear-gradient(rgba(20,35,26,0.35), rgba(20,35,26,0.35)),
+    #26382C;
+}
+
+.hero h1 {
+  font-size: clamp(65px, 13vw, 150px);
+  letter-spacing: 5px;
+  line-height: 1;
+}
+
+.hero p {
+  font-size: 13px;
+  letter-spacing: 5px;
+}
+
+.hero button {
+  padding: 16px 38px;
+  letter-spacing: 3px;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #F5F3EB;
+  transform: translateY(-3px);
+}
+
+.products {
+  padding: 100px 7%;
+}
+
+.section-heading {
+  margin-bottom: 55px;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px, 5vw, 55px);
+}
+
+.product-grid {
+  gap: 28px;
+}
+
+.product-card {
+  padding: 12px;
+  border-radius: 4px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.product-image {
+  border-radius: 2px;
+  aspect-ratio: 4 / 5;
+}
+
+.product-card h3 {
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.product-card p {
+  font-size: 15px;
+}
+
+.add-cart {
+  border-radius: 2px;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.footer {
+  background: #26382C;
+  padding: 75px 20px 30px;
+}
+
+.footer-links a {
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #D6B98C;
+}
+
+.cart-panel {
+  box-shadow: -10px 0 40px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    gap: 15px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    min-height: 70vh;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+    letter-spacing: 1px;
+  }
+
+  .products {
+    padding: 60px 5%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product-card {
+    padding: 8px;
+  }
+
+  .product-image {
+    aspect-ratio: 3 / 4;
+  }
+
+  .product-card h3 {
+    font-size: 14px;
+  }
+
+  .add-cart {
+    padding: 12px 5px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
