@@ -196,16 +196,22 @@ if (window.location.pathname === '/reset-password') {
     </div>
   </div>
 )}
-      <section className="hero">
-        <p>THE WORLD OF JUTHÉ NOIR</p>
-        <h1>WEAR YOUR<br />SPACE.</h1>
-        <p>Timeless Style. Unspoken Elegance.</p>
-        <button>SHOP NOW →</button>
-      </section>
-      <section className="products">
+     
+<section className="hero">
+  <p>THE ART OF ELEGANCE</p>
+  <h1>JUTHÉ<br />NOIR.</h1>
+  <p>TIMELESS FORMAL WEAR. EFFORTLESS LUXURY.</p>
+  <button onClick={() => document.querySelector('.products').scrollIntoView({ behavior: 'smooth' })}>
+    EXPLORE COLLECTION →
+  </button>
+  <span>EST. 2026</span>
+</section>
+
+<section className="products">
   <div className="section-heading">
-    <p>OUR COLLECTION</p>
-    <h2>FRESH DROPS.</h2>
+    <p>CURATED WITH ELEGANCE</p>
+    <h2>THE FORMAL EDIT.</h2>
+    <span>Discover timeless pieces for every occasion.</span>
   </div>
 
   <div className="product-grid">
@@ -214,9 +220,7 @@ if (window.location.pathname === '/reset-password') {
         <div className="product-image">
           {product.image_url ? (
             <img src={product.image_url} alt={product.name} />
-            
           ) : (
-            
             <span>{product.id}</span>
           )}
         </div>
@@ -224,29 +228,31 @@ if (window.location.pathname === '/reset-password') {
         <h3>{product.name}</h3>
         <p>{product.description}</p>
         <h4>৳{product.price}</h4>
-        <select className="size-select" defaultValue="M">
-  <option value="S">Size S</option>
-  <option value="M">Size M</option>
-  <option value="L">Size L</option>
-  <option value="XL">Size XL</option>
-</select>
-        <button
-  className="add-cart"
-  onClick={(e) => {
-    const size = e.target.parentElement.querySelector('.size-select').value
 
-    setCart((prevCart) => [
-      ...prevCart,
-      { ...product, size, quantity: 1 }
-    ])
-  }}
->
-  ADD TO CART
-</button>
+        <select className="size-select" defaultValue="M">
+          <option value="S">Size S</option>
+          <option value="M">Size M</option>
+          <option value="L">Size L</option>
+          <option value="XL">Size XL</option>
+        </select>
+
+        <button
+          className="add-cart"
+          onClick={(e) => {
+            const size = e.target.parentElement.querySelector('.size-select').value
+            setCart((prevCart) => [
+              ...prevCart,
+              { ...product, size, quantity: 1 }
+            ])
+          }}
+        >
+          ADD TO CART
+        </button>
       </div>
     ))}
   </div>
 </section>
+
 
 <footer className="footer">
   <h2>JUTHÉ NOIR</h2>

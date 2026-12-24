@@ -13,7 +13,9 @@ export default function ResetPassword() {
       password
     })
 
-    setMessage(error ? error.message : 'Password updated successfully!')
+    setMessage(
+      error ? error.message : 'Password updated successfully!'
+    )
   }
 
   return (
@@ -27,8 +29,8 @@ export default function ResetPassword() {
           placeholder="New Password"
           value={password}
           onChange={e => setPassword(e.target.value)}
-          required
           minLength={8}
+          required
         />
         <button type="submit">UPDATE PASSWORD</button>
       </form>

@@ -765,3 +765,189 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* JUTHE NOIR - ELEGANT FORMAL LUXURY */
+
+:root {
+  --lux-black: #171512;
+  --lux-cream: #F5F0E7;
+  --lux-gold: #B69A69;
+  --lux-burgundy: #632D37;
+  --lux-text: #302A25;
+}
+
+body {
+  background: var(--lux-cream);
+  color: var(--lux-text);
+  font-family: Georgia, serif;
+}
+
+.navbar {
+  background: var(--lux-black);
+  color: var(--lux-cream);
+  border-bottom: 1px solid var(--lux-gold);
+}
+
+.navbar h2,
+.nav-links a {
+  color: var(--lux-cream);
+}
+
+.navbar .cart {
+  background: var(--lux-gold);
+  color: var(--lux-black);
+  border-radius: 0;
+}
+
+.hero {
+  background: var(--lux-black);
+  color: var(--lux-cream);
+  min-height: 82vh;
+  border-bottom: 3px solid var(--lux-gold);
+}
+
+.hero h1 {
+  color: var(--lux-cream);
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 8px;
+}
+
+.hero p {
+  color: var(--lux-gold);
+  letter-spacing: 5px;
+}
+
+.hero button {
+  background: var(--lux-gold);
+  color: var(--lux-black);
+  border-radius: 0;
+  letter-spacing: 3px;
+}
+
+.products {
+  background: var(--lux-cream);
+  padding: 90px 7%;
+}
+
+.section-heading p {
+  color: var(--lux-burgundy);
+  letter-spacing: 5px;
+}
+
+.section-heading h2 {
+  color: var(--lux-black);
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 4px;
+}
+
+.product-grid {
+  gap: 25px;
+}
+
+.product-card {
+  background: #FFFCF7;
+  border: 1px solid #E5DCCB;
+  border-radius: 0;
+  padding: 12px;
+  box-shadow: none;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #17151212;
+}
+
+.product-image {
+  border-radius: 0;
+  aspect-ratio: 3 / 4;
+}
+
+.product-card h3 {
+  color: var(--lux-black);
+  font-family: Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.product-card p {
+  color: var(--lux-burgundy);
+}
+
+.add-cart {
+  background: var(--lux-black);
+  color: white;
+  border: 1px solid var(--lux-gold);
+  border-radius: 0;
+  letter-spacing: 2px;
+}
+
+.add-cart:hover {
+  background: var(--lux-burgundy);
+  color: white;
+}
+
+.footer {
+  background: var(--lux-black);
+  color: var(--lux-cream);
+  border-top: 2px solid var(--lux-gold);
+}
+
+.footer h2 {
+  color: var(--lux-gold);
+}
+
+.cart-panel {
+  background: var(--lux-cream);
+  color: var(--lux-black);
+}
+
+.checkout-btn {
+  background: var(--lux-black);
+  border-radius: 0;
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+  }
+
+  .products {
+    padding: 55px 4%;
+  }
+}
+
+.hero span {
+  color: #B69A69;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.section-heading span {
+  display: block;
+  margin-top: 15px;
+  color: #827566;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.product-card h4 {
+  color: #632D37;
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.size-select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: #F5F0E7;
+  border: 1px solid #D6C7AE;
+  color: #302A25;
+}
