@@ -22,7 +22,6 @@ function App() {
       )
     )
   }
-
   function removeFromCart(index) {
     setCart((prevCart) =>
       prevCart.filter((item, i) => i !== index)
